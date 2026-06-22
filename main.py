@@ -11,7 +11,7 @@ def main():
     scores = []
 
     # 1. scoring
-    for t in UNIVERSE:
+    for t in UNIVERSE[:20]:
         hist, info = get_data(t)
         if hist.empty:
             continue
